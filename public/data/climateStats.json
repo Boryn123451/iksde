@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T02:53:18.698Z",
-  "start_date": "2026-11-02",
-  "end_date": "2026-12-02",
+  "updated": "2026-12-05T10:12:55.406Z",
+  "start_date": "2026-11-03",
+  "end_date": "2026-12-03",
   "hot": [
     {
       "name": "Fitzroy Crossing",
@@ -94,14 +94,6 @@
       "lon": 142.787
     },
     {
-      "name": "Oymyakon Station",
-      "country": "Rosja",
-      "temp": -52.3,
-      "date": "2026-11-26",
-      "lat": 63.45,
-      "lon": 142.79
-    },
-    {
       "name": "Klinck Station",
       "country": "Grenlandia",
       "temp": -47.1,
@@ -126,28 +118,12 @@
       "lon": -38.46
     },
     {
-      "name": "Batagay Station",
-      "country": "Rosja",
-      "temp": -46.2,
-      "date": "2026-11-26",
-      "lat": 67.66,
-      "lon": 134.64
-    },
-    {
       "name": "Verkhoyansk",
       "country": "Rosja",
       "temp": -45.6,
       "date": "2026-11-25",
       "lat": 67.551,
       "lon": 133.385
-    },
-    {
-      "name": "Verkhoyansk St.",
-      "country": "Rosja",
-      "temp": -45.6,
-      "date": "2026-11-25",
-      "lat": 67.54,
-      "lon": 133.39
     },
     {
       "name": "Eismitte",
@@ -164,6 +140,30 @@
       "date": "2026-11-19",
       "lat": 78.067,
       "lon": -38.483
+    },
+    {
+      "name": "Zhigansk",
+      "country": "Rosja",
+      "temp": -43.2,
+      "date": "2026-12-03",
+      "lat": 66.769,
+      "lon": 123.364
+    },
+    {
+      "name": "Vilyuysk",
+      "country": "Rosja",
+      "temp": -42,
+      "date": "2026-12-03",
+      "lat": 63.755,
+      "lon": 121.624
+    },
+    {
+      "name": "Ust-Nera",
+      "country": "Rosja",
+      "temp": -40,
+      "date": "2026-11-25",
+      "lat": 64.567,
+      "lon": 143.237
     }
   ]
 }
