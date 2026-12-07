@@ -1,16 +1,8 @@
 {
-  "updated": "2026-12-06T09:54:09.807Z",
-  "start_date": "2026-11-04",
-  "end_date": "2026-12-04",
+  "updated": "2026-12-07T10:59:18.752Z",
+  "start_date": "2026-11-05",
+  "end_date": "2026-12-05",
   "hot": [
-    {
-      "name": "Fitzroy Crossing",
-      "country": "Australia",
-      "temp": 45.5,
-      "date": "2026-11-04",
-      "lat": -18.194,
-      "lon": 125.563
-    },
     {
       "name": "Roebourne",
       "country": "Australia",
@@ -26,6 +18,14 @@
       "date": "2026-11-22",
       "lat": -25.899,
       "lon": 139.351
+    },
+    {
+      "name": "Fitzroy Crossing",
+      "country": "Australia",
+      "temp": 44.6,
+      "date": "2026-11-29",
+      "lat": -18.194,
+      "lon": 125.563
     },
     {
       "name": "Marble Bar",
@@ -60,14 +60,6 @@
       "lon": 140.198
     },
     {
-      "name": "Villamontes",
-      "country": "Boliwia",
-      "temp": 43.6,
-      "date": "2026-11-04",
-      "lat": -21.261,
-      "lon": -63.454
-    },
-    {
       "name": "Tete",
       "country": "Mozambik",
       "temp": 43.4,
@@ -76,12 +68,20 @@
       "lon": 33.586
     },
     {
-      "name": "Port Hedland",
-      "country": "Australia",
+      "name": "Oran",
+      "country": "Argentyna",
       "temp": 43.2,
-      "date": "2026-11-04",
-      "lat": -20.311,
-      "lon": 118.601
+      "date": "2026-11-13",
+      "lat": -23.133,
+      "lon": -64.316
+    },
+    {
+      "name": "Rivadavia",
+      "country": "Argentyna",
+      "temp": 42.5,
+      "date": "2026-11-13",
+      "lat": -24.192,
+      "lon": -62.898
     }
   ],
   "cold": [
@@ -126,6 +126,14 @@
       "lon": 133.385
     },
     {
+      "name": "Erbogachen",
+      "country": "Rosja",
+      "temp": -45.1,
+      "date": "2026-12-05",
+      "lat": 61.275,
+      "lon": 108.017
+    },
+    {
       "name": "Eismitte",
       "country": "Grenlandia",
       "temp": -44.8,
@@ -156,14 +164,6 @@
       "date": "2026-12-04",
       "lat": 63.755,
       "lon": 121.624
-    },
-    {
-      "name": "Ust-Nera",
-      "country": "Rosja",
-      "temp": -40,
-      "date": "2026-11-25",
-      "lat": 64.567,
-      "lon": 143.237
     }
   ]
 }
