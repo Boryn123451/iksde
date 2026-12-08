@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T10:59:18.752Z",
-  "start_date": "2026-11-05",
-  "end_date": "2026-12-05",
+  "updated": "2026-12-08T12:51:54.848Z",
+  "start_date": "2026-11-06",
+  "end_date": "2026-12-06",
   "hot": [
     {
       "name": "Roebourne",
@@ -10,6 +10,14 @@
       "date": "2026-12-02",
       "lat": -20.778,
       "lon": 117.143
+    },
+    {
+      "name": "Coober Pedy",
+      "country": "Australia",
+      "temp": 44.7,
+      "date": "2026-12-06",
+      "lat": -29.014,
+      "lon": 134.755
     },
     {
       "name": "Birdsville",
@@ -28,28 +36,36 @@
       "lon": 125.563
     },
     {
-      "name": "Marble Bar",
+      "name": "Roxby Downs",
       "country": "Australia",
-      "temp": 44.2,
-      "date": "2026-12-02",
-      "lat": -21.171,
-      "lon": 119.743
+      "temp": 44.5,
+      "date": "2026-12-06",
+      "lat": -30.563,
+      "lon": 136.879
     },
     {
       "name": "Oodnadatta",
       "country": "Australia",
-      "temp": 44,
-      "date": "2026-11-22",
+      "temp": 44.4,
+      "date": "2026-12-06",
       "lat": -27.548,
       "lon": 135.445
     },
     {
       "name": "Oodnadatta Air.",
       "country": "Australia",
-      "temp": 44,
-      "date": "2026-11-22",
+      "temp": 44.4,
+      "date": "2026-12-06",
       "lat": -27.557,
       "lon": 135.452
+    },
+    {
+      "name": "Marble Bar",
+      "country": "Australia",
+      "temp": 44.2,
+      "date": "2026-12-02",
+      "lat": -21.171,
+      "lon": 119.743
     },
     {
       "name": "Moomba",
@@ -60,28 +76,12 @@
       "lon": 140.198
     },
     {
-      "name": "Tete",
-      "country": "Mozambik",
-      "temp": 43.4,
-      "date": "2026-11-08",
-      "lat": -16.156,
-      "lon": 33.586
-    },
-    {
-      "name": "Oran",
-      "country": "Argentyna",
-      "temp": 43.2,
-      "date": "2026-11-13",
-      "lat": -23.133,
-      "lon": -64.316
-    },
-    {
-      "name": "Rivadavia",
-      "country": "Argentyna",
-      "temp": 42.5,
-      "date": "2026-11-13",
-      "lat": -24.192,
-      "lon": -62.898
+      "name": "Woomera",
+      "country": "Australia",
+      "temp": 43.6,
+      "date": "2026-12-06",
+      "lat": -31.199,
+      "lon": 136.832
     }
   ],
   "cold": [
@@ -92,6 +92,54 @@
       "date": "2026-11-26",
       "lat": 63.462,
       "lon": 142.787
+    },
+    {
+      "name": "Oymyakon Station",
+      "country": "Rosja",
+      "temp": -52.3,
+      "date": "2026-11-26",
+      "lat": 63.45,
+      "lon": 142.79
+    },
+    {
+      "name": "Ridge A",
+      "country": "Antarktyda",
+      "temp": -52.3,
+      "date": "2026-11-10",
+      "lat": -81.5,
+      "lon": 73.5
+    },
+    {
+      "name": "Dome A (Kunlun)",
+      "country": "Antarktyda",
+      "temp": -51.4,
+      "date": "2026-11-06",
+      "lat": -80.367,
+      "lon": 77.35
+    },
+    {
+      "name": "Vostok Station",
+      "country": "Antarktyda",
+      "temp": -50.2,
+      "date": "2026-11-07",
+      "lat": -78.464,
+      "lon": 106.837
+    },
+    {
+      "name": "Dome C (Concordia)",
+      "country": "Antarktyda",
+      "temp": -49.2,
+      "date": "2026-11-07",
+      "lat": -75.1,
+      "lon": 123.35
+    },
+    {
+      "name": "Dome F (Valkyrie)",
+      "country": "Antarktyda",
+      "temp": -48.3,
+      "date": "2026-11-10",
+      "lat": -77.317,
+      "lon": 39.7
     },
     {
       "name": "Klinck Station",
@@ -116,54 +164,6 @@
       "date": "2026-11-12",
       "lat": 72.58,
       "lon": -38.46
-    },
-    {
-      "name": "Verkhoyansk",
-      "country": "Rosja",
-      "temp": -45.6,
-      "date": "2026-11-25",
-      "lat": 67.551,
-      "lon": 133.385
-    },
-    {
-      "name": "Erbogachen",
-      "country": "Rosja",
-      "temp": -45.1,
-      "date": "2026-12-05",
-      "lat": 61.275,
-      "lon": 108.017
-    },
-    {
-      "name": "Eismitte",
-      "country": "Grenlandia",
-      "temp": -44.8,
-      "date": "2026-11-13",
-      "lat": 70.9,
-      "lon": -40.7
-    },
-    {
-      "name": "North Ice Station",
-      "country": "Grenlandia",
-      "temp": -44.6,
-      "date": "2026-11-19",
-      "lat": 78.067,
-      "lon": -38.483
-    },
-    {
-      "name": "Zhigansk",
-      "country": "Rosja",
-      "temp": -43.2,
-      "date": "2026-12-03",
-      "lat": 66.769,
-      "lon": 123.364
-    },
-    {
-      "name": "Vilyuysk",
-      "country": "Rosja",
-      "temp": -42.2,
-      "date": "2026-12-04",
-      "lat": 63.755,
-      "lon": 121.624
     }
   ]
 }
