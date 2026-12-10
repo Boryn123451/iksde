@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-09T14:16:57.609Z",
-  "start_date": "2026-11-07",
-  "end_date": "2026-12-07",
+  "updated": "2026-12-10T16:22:41.752Z",
+  "start_date": "2026-11-08",
+  "end_date": "2026-12-08",
   "hot": [
     {
       "name": "Roebourne",
       "country": "Australia",
-      "temp": 45.1,
-      "date": "2026-12-02",
+      "temp": 45.2,
+      "date": "2026-12-08",
       "lat": -20.778,
       "lon": 117.143
+    },
+    {
+      "name": "Marble Bar",
+      "country": "Australia",
+      "temp": 44.8,
+      "date": "2026-12-08",
+      "lat": -21.171,
+      "lon": 119.743
     },
     {
       "name": "Coober Pedy",
@@ -50,14 +58,6 @@
       "date": "2026-12-06",
       "lat": -27.548,
       "lon": 135.445
-    },
-    {
-      "name": "Marble Bar",
-      "country": "Australia",
-      "temp": 44.4,
-      "date": "2026-12-07",
-      "lat": -21.171,
-      "lon": 119.743
     },
     {
       "name": "Oodnadatta Air.",
@@ -134,36 +134,36 @@
       "lon": 133.385
     },
     {
+      "name": "Zhigansk",
+      "country": "Rosja",
+      "temp": -45.4,
+      "date": "2026-12-08",
+      "lat": 66.769,
+      "lon": 123.364
+    },
+    {
+      "name": "Saskylakh",
+      "country": "Rosja",
+      "temp": -45,
+      "date": "2026-12-08",
+      "lat": 71.966,
+      "lon": 114.083
+    },
+    {
+      "name": "Tura",
+      "country": "Rosja",
+      "temp": -44.8,
+      "date": "2026-12-08",
+      "lat": 64.281,
+      "lon": 100.22
+    },
+    {
       "name": "Eismitte",
       "country": "Grenlandia",
       "temp": -44.8,
       "date": "2026-11-13",
       "lat": 70.9,
       "lon": -40.7
-    },
-    {
-      "name": "North Ice Station",
-      "country": "Grenlandia",
-      "temp": -44.6,
-      "date": "2026-11-19",
-      "lat": 78.067,
-      "lon": -38.483
-    },
-    {
-      "name": "Tura",
-      "country": "Rosja",
-      "temp": -43.7,
-      "date": "2026-12-07",
-      "lat": 64.281,
-      "lon": 100.22
-    },
-    {
-      "name": "Zhigansk",
-      "country": "Rosja",
-      "temp": -43.2,
-      "date": "2026-12-03",
-      "lat": 66.769,
-      "lon": 123.364
     }
   ]
 }
