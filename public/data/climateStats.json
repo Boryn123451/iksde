@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T16:22:41.752Z",
-  "start_date": "2026-11-08",
-  "end_date": "2026-12-08",
+  "updated": "2026-12-11T17:39:40.363Z",
+  "start_date": "2026-11-09",
+  "end_date": "2026-12-09",
   "hot": [
     {
       "name": "Roebourne",
@@ -118,6 +118,14 @@
       "lon": -38.46
     },
     {
+      "name": "Verkhoyansk",
+      "country": "Rosja",
+      "temp": -46.5,
+      "date": "2026-12-09",
+      "lat": 67.551,
+      "lon": 133.385
+    },
+    {
       "name": "Erbogachen",
       "country": "Rosja",
       "temp": -46.4,
@@ -126,26 +134,18 @@
       "lon": 108.017
     },
     {
-      "name": "Verkhoyansk",
-      "country": "Rosja",
-      "temp": -45.6,
-      "date": "2026-11-25",
-      "lat": 67.551,
-      "lon": 133.385
-    },
-    {
       "name": "Zhigansk",
       "country": "Rosja",
-      "temp": -45.4,
-      "date": "2026-12-08",
+      "temp": -46,
+      "date": "2026-12-09",
       "lat": 66.769,
       "lon": 123.364
     },
     {
       "name": "Saskylakh",
       "country": "Rosja",
-      "temp": -45,
-      "date": "2026-12-08",
+      "temp": -45.5,
+      "date": "2026-12-09",
       "lat": 71.966,
       "lon": 114.083
     },
