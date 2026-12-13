@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T16:30:47.942Z",
-  "start_date": "2026-11-10",
-  "end_date": "2026-12-10",
+  "updated": "2026-12-13T15:32:37.916Z",
+  "start_date": "2026-11-11",
+  "end_date": "2026-12-11",
   "hot": [
     {
       "name": "Roebourne",
@@ -96,16 +96,24 @@
     {
       "name": "Batagay",
       "country": "Rosja",
-      "temp": -47.6,
-      "date": "2026-12-10",
+      "temp": -48.3,
+      "date": "2026-12-11",
       "lat": 67.65,
       "lon": 134.633
     },
     {
+      "name": "Verkhoyansk",
+      "country": "Rosja",
+      "temp": -48,
+      "date": "2026-12-11",
+      "lat": 67.551,
+      "lon": 133.385
+    },
+    {
       "name": "Zhigansk",
       "country": "Rosja",
-      "temp": -47.2,
-      "date": "2026-12-10",
+      "temp": -47.5,
+      "date": "2026-12-11",
       "lat": 66.769,
       "lon": 123.364
     },
@@ -118,20 +126,20 @@
       "lon": -40.483
     },
     {
-      "name": "Verkhoyansk",
-      "country": "Rosja",
-      "temp": -46.7,
-      "date": "2026-12-10",
-      "lat": 67.551,
-      "lon": 133.385
-    },
-    {
       "name": "Summit Station",
       "country": "Grenlandia",
       "temp": -46.7,
       "date": "2026-11-12",
       "lat": 72.58,
       "lon": -38.46
+    },
+    {
+      "name": "Vilyuysk",
+      "country": "Rosja",
+      "temp": -46.6,
+      "date": "2026-12-11",
+      "lat": 63.755,
+      "lon": 121.624
     },
     {
       "name": "Erbogachen",
@@ -142,28 +150,20 @@
       "lon": 108.017
     },
     {
-      "name": "Saskylakh",
+      "name": "Chura",
       "country": "Rosja",
-      "temp": -45.5,
-      "date": "2026-12-09",
-      "lat": 71.966,
-      "lon": 114.083
+      "temp": -46,
+      "date": "2026-12-11",
+      "lat": 60.983,
+      "lon": 130.633
     },
     {
-      "name": "Tura",
+      "name": "Ust-Nera",
       "country": "Rosja",
-      "temp": -44.8,
-      "date": "2026-12-08",
-      "lat": 64.281,
-      "lon": 100.22
-    },
-    {
-      "name": "Eismitte",
-      "country": "Grenlandia",
-      "temp": -44.8,
-      "date": "2026-11-13",
-      "lat": 70.9,
-      "lon": -40.7
+      "temp": -45.6,
+      "date": "2026-12-11",
+      "lat": 64.567,
+      "lon": 143.237
     }
   ]
 }
