@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T15:32:37.916Z",
-  "start_date": "2026-11-11",
-  "end_date": "2026-12-11",
+  "updated": "2026-12-14T16:53:18.294Z",
+  "start_date": "2026-11-12",
+  "end_date": "2026-12-12",
   "hot": [
     {
       "name": "Roebourne",
@@ -94,6 +94,14 @@
       "lon": 142.787
     },
     {
+      "name": "Verkhoyansk",
+      "country": "Rosja",
+      "temp": -48.5,
+      "date": "2026-12-12",
+      "lat": 67.551,
+      "lon": 133.385
+    },
+    {
       "name": "Batagay",
       "country": "Rosja",
       "temp": -48.3,
@@ -102,18 +110,10 @@
       "lon": 134.633
     },
     {
-      "name": "Verkhoyansk",
-      "country": "Rosja",
-      "temp": -48,
-      "date": "2026-12-11",
-      "lat": 67.551,
-      "lon": 133.385
-    },
-    {
       "name": "Zhigansk",
       "country": "Rosja",
-      "temp": -47.5,
-      "date": "2026-12-11",
+      "temp": -47.9,
+      "date": "2026-12-12",
       "lat": 66.769,
       "lon": 123.364
     },
@@ -150,20 +150,20 @@
       "lon": 108.017
     },
     {
+      "name": "Ust-Nera",
+      "country": "Rosja",
+      "temp": -46.1,
+      "date": "2026-12-12",
+      "lat": 64.567,
+      "lon": 143.237
+    },
+    {
       "name": "Chura",
       "country": "Rosja",
       "temp": -46,
       "date": "2026-12-11",
       "lat": 60.983,
       "lon": 130.633
-    },
-    {
-      "name": "Ust-Nera",
-      "country": "Rosja",
-      "temp": -45.6,
-      "date": "2026-12-11",
-      "lat": 64.567,
-      "lon": 143.237
     }
   ]
 }
