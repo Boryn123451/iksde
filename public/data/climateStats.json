@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T21:13:14.078Z",
-  "start_date": "2026-11-13",
-  "end_date": "2026-12-13",
+  "updated": "2026-12-16T13:15:30.905Z",
+  "start_date": "2026-11-14",
+  "end_date": "2026-12-14",
   "hot": [
     {
       "name": "Birdsville",
@@ -14,7 +14,7 @@
     {
       "name": "Roebourne",
       "country": "Australia",
-      "temp": 45.2,
+      "temp": 45.3,
       "date": "2026-12-08",
       "lat": -20.778,
       "lon": 117.143
@@ -30,18 +30,10 @@
     {
       "name": "Marble Bar",
       "country": "Australia",
-      "temp": 44.8,
+      "temp": 45,
       "date": "2026-12-08",
       "lat": -21.171,
       "lon": 119.743
-    },
-    {
-      "name": "Coober Pedy",
-      "country": "Australia",
-      "temp": 44.7,
-      "date": "2026-12-06",
-      "lat": -29.014,
-      "lon": 134.755
     },
     {
       "name": "Fitzroy Crossing",
@@ -52,6 +44,30 @@
       "lon": 125.563
     },
     {
+      "name": "Oodnadatta",
+      "country": "Australia",
+      "temp": 44.5,
+      "date": "2026-12-06",
+      "lat": -27.548,
+      "lon": 135.445
+    },
+    {
+      "name": "Oodnadatta Air.",
+      "country": "Australia",
+      "temp": 44.5,
+      "date": "2026-12-06",
+      "lat": -27.557,
+      "lon": 135.452
+    },
+    {
+      "name": "Coober Pedy",
+      "country": "Australia",
+      "temp": 44.5,
+      "date": "2026-12-06",
+      "lat": -29.014,
+      "lon": 134.755
+    },
+    {
       "name": "Roxby Downs",
       "country": "Australia",
       "temp": 44.5,
@@ -60,25 +76,9 @@
       "lon": 136.879
     },
     {
-      "name": "Oodnadatta",
-      "country": "Australia",
-      "temp": 44.4,
-      "date": "2026-12-06",
-      "lat": -27.548,
-      "lon": 135.445
-    },
-    {
-      "name": "Oodnadatta Air.",
-      "country": "Australia",
-      "temp": 44.4,
-      "date": "2026-12-06",
-      "lat": -27.557,
-      "lon": 135.452
-    },
-    {
       "name": "Woomera",
       "country": "Australia",
-      "temp": 43.6,
+      "temp": 43.7,
       "date": "2026-12-06",
       "lat": -31.199,
       "lon": 136.832
@@ -88,10 +88,18 @@
     {
       "name": "Oymyakon",
       "country": "Rosja",
-      "temp": -52.3,
+      "temp": -51.7,
       "date": "2026-11-26",
       "lat": 63.462,
       "lon": 142.787
+    },
+    {
+      "name": "Oymyakon Station",
+      "country": "Rosja",
+      "temp": -51.7,
+      "date": "2026-11-26",
+      "lat": 63.45,
+      "lon": 142.79
     },
     {
       "name": "Verkhoyansk",
@@ -102,68 +110,60 @@
       "lon": 133.385
     },
     {
+      "name": "Verkhoyansk St.",
+      "country": "Rosja",
+      "temp": -50.1,
+      "date": "2026-12-13",
+      "lat": 67.54,
+      "lon": 133.39
+    },
+    {
       "name": "Batagay",
       "country": "Rosja",
-      "temp": -49.3,
+      "temp": -49.2,
       "date": "2026-12-13",
       "lat": 67.65,
       "lon": 134.633
     },
     {
+      "name": "Zhigansk Station",
+      "country": "Rosja",
+      "temp": -47.8,
+      "date": "2026-12-12",
+      "lat": 66.77,
+      "lon": 123.37
+    },
+    {
       "name": "Zhigansk",
       "country": "Rosja",
-      "temp": -47.9,
+      "temp": -47.7,
       "date": "2026-12-12",
       "lat": 66.769,
       "lon": 123.364
     },
     {
-      "name": "Klinck Station",
-      "country": "Grenlandia",
+      "name": "Batagay Station",
+      "country": "Rosja",
+      "temp": -47.3,
+      "date": "2026-12-11",
+      "lat": 67.66,
+      "lon": 134.64
+    },
+    {
+      "name": "Susuman",
+      "country": "Rosja",
+      "temp": -47.3,
+      "date": "2026-12-14",
+      "lat": 62.783,
+      "lon": 148.15
+    },
+    {
+      "name": "Dome A (Kunlun)",
+      "country": "Antarktyda",
       "temp": -47.1,
-      "date": "2026-11-13",
-      "lat": 72.3,
-      "lon": -40.483
-    },
-    {
-      "name": "Vilyuysk",
-      "country": "Rosja",
-      "temp": -46.6,
-      "date": "2026-12-11",
-      "lat": 63.755,
-      "lon": 121.624
-    },
-    {
-      "name": "Erbogachen",
-      "country": "Rosja",
-      "temp": -46.4,
-      "date": "2026-12-06",
-      "lat": 61.275,
-      "lon": 108.017
-    },
-    {
-      "name": "Ust-Nera",
-      "country": "Rosja",
-      "temp": -46.1,
-      "date": "2026-12-12",
-      "lat": 64.567,
-      "lon": 143.237
-    },
-    {
-      "name": "Summit Station",
-      "country": "Grenlandia",
-      "temp": -46.1,
-      "date": "2026-11-13",
-      "lat": 72.58,
-      "lon": -38.46
-    },
-    {
-      "name": "Chura",
-      "country": "Rosja",
-      "temp": -46,
-      "date": "2026-12-11",
-      "lat": 60.983,
-      "lon": 130.633
+      "date": "2026-11-14",
+      "lat": -80.367,
+      "lon": 77.35
     }
   ]
 }
