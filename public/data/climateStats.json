@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T07:46:45.533Z",
-  "start_date": "2026-11-16",
-  "end_date": "2026-12-16",
+  "updated": "2026-12-19T07:29:15.490Z",
+  "start_date": "2026-11-17",
+  "end_date": "2026-12-17",
   "hot": [
     {
       "name": "Birdsville",
@@ -94,60 +94,20 @@
       "lon": 142.787
     },
     {
-      "name": "Oymyakon Station",
-      "country": "Rosja",
-      "temp": -51.7,
-      "date": "2026-11-26",
-      "lat": 63.45,
-      "lon": 142.79
-    },
-    {
-      "name": "Susuman",
-      "country": "Rosja",
-      "temp": -50.2,
-      "date": "2026-12-16",
-      "lat": 62.783,
-      "lon": 148.15
-    },
-    {
       "name": "Verkhoyansk",
       "country": "Rosja",
-      "temp": -50.1,
-      "date": "2026-12-13",
+      "temp": -50.3,
+      "date": "2026-12-17",
       "lat": 67.551,
       "lon": 133.385
     },
     {
-      "name": "Verkhoyansk St.",
-      "country": "Rosja",
-      "temp": -50.1,
-      "date": "2026-12-13",
-      "lat": 67.54,
-      "lon": 133.39
-    },
-    {
       "name": "Batagay",
       "country": "Rosja",
-      "temp": -49.2,
-      "date": "2026-12-13",
+      "temp": -50,
+      "date": "2026-12-17",
       "lat": 67.65,
       "lon": 134.633
-    },
-    {
-      "name": "Zyryanka",
-      "country": "Rosja",
-      "temp": -49.2,
-      "date": "2026-12-16",
-      "lat": 65.733,
-      "lon": 150.85
-    },
-    {
-      "name": "Zhigansk Station",
-      "country": "Rosja",
-      "temp": -47.8,
-      "date": "2026-12-12",
-      "lat": 66.77,
-      "lon": 123.37
     },
     {
       "name": "Zhigansk",
@@ -158,12 +118,52 @@
       "lon": 123.364
     },
     {
-      "name": "Seymchan",
+      "name": "Klinck Station",
+      "country": "Grenlandia",
+      "temp": -47.2,
+      "date": "2026-12-17",
+      "lat": 72.3,
+      "lon": -40.483
+    },
+    {
+      "name": "Vilyuysk",
       "country": "Rosja",
-      "temp": -47.6,
+      "temp": -46.6,
+      "date": "2026-12-11",
+      "lat": 63.755,
+      "lon": 121.624
+    },
+    {
+      "name": "Saskylakh",
+      "country": "Rosja",
+      "temp": -46.3,
       "date": "2026-12-16",
-      "lat": 62.933,
-      "lon": 152.383
+      "lat": 71.966,
+      "lon": 114.083
+    },
+    {
+      "name": "Erbogachen",
+      "country": "Rosja",
+      "temp": -46.2,
+      "date": "2026-12-06",
+      "lat": 61.275,
+      "lon": 108.017
+    },
+    {
+      "name": "Ust-Nera",
+      "country": "Rosja",
+      "temp": -46.1,
+      "date": "2026-12-12",
+      "lat": 64.567,
+      "lon": 143.237
+    },
+    {
+      "name": "Chura",
+      "country": "Rosja",
+      "temp": -46,
+      "date": "2026-12-11",
+      "lat": 60.983,
+      "lon": 130.633
     }
   ]
 }
