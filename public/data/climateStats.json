@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T07:29:15.490Z",
-  "start_date": "2026-11-17",
-  "end_date": "2026-12-17",
+  "updated": "2026-12-20T07:37:00.271Z",
+  "start_date": "2026-11-18",
+  "end_date": "2026-12-18",
   "hot": [
     {
       "name": "Birdsville",
@@ -86,28 +86,36 @@
   ],
   "cold": [
     {
-      "name": "Oymyakon",
+      "name": "Batagay",
       "country": "Rosja",
-      "temp": -51.7,
-      "date": "2026-11-26",
-      "lat": 63.462,
-      "lon": 142.787
+      "temp": -55.8,
+      "date": "2026-12-18",
+      "lat": 67.65,
+      "lon": 134.633
     },
     {
       "name": "Verkhoyansk",
       "country": "Rosja",
-      "temp": -50.3,
-      "date": "2026-12-17",
+      "temp": -55,
+      "date": "2026-12-18",
       "lat": 67.551,
       "lon": 133.385
     },
     {
-      "name": "Batagay",
+      "name": "Oymyakon",
       "country": "Rosja",
-      "temp": -50,
-      "date": "2026-12-17",
-      "lat": 67.65,
-      "lon": 134.633
+      "temp": -52.3,
+      "date": "2026-12-18",
+      "lat": 63.462,
+      "lon": 142.787
+    },
+    {
+      "name": "Eismitte",
+      "country": "Grenlandia",
+      "temp": -47.9,
+      "date": "2026-12-18",
+      "lat": 70.9,
+      "lon": -40.7
     },
     {
       "name": "Zhigansk",
@@ -116,6 +124,14 @@
       "date": "2026-12-12",
       "lat": 66.769,
       "lon": 123.364
+    },
+    {
+      "name": "Saskylakh",
+      "country": "Rosja",
+      "temp": -47.5,
+      "date": "2026-12-18",
+      "lat": 71.966,
+      "lon": 114.083
     },
     {
       "name": "Klinck Station",
@@ -134,14 +150,6 @@
       "lon": 121.624
     },
     {
-      "name": "Saskylakh",
-      "country": "Rosja",
-      "temp": -46.3,
-      "date": "2026-12-16",
-      "lat": 71.966,
-      "lon": 114.083
-    },
-    {
       "name": "Erbogachen",
       "country": "Rosja",
       "temp": -46.2,
@@ -156,14 +164,6 @@
       "date": "2026-12-12",
       "lat": 64.567,
       "lon": 143.237
-    },
-    {
-      "name": "Chura",
-      "country": "Rosja",
-      "temp": -46,
-      "date": "2026-12-11",
-      "lat": 60.983,
-      "lon": 130.633
     }
   ]
 }
