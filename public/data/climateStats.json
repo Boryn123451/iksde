@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T08:32:14.837Z",
-  "start_date": "2026-11-20",
-  "end_date": "2026-12-20",
+  "updated": "2026-12-23T08:21:31.566Z",
+  "start_date": "2026-11-21",
+  "end_date": "2026-12-21",
   "hot": [
     {
       "name": "Birdsville",
@@ -94,28 +94,12 @@
       "lon": 134.633
     },
     {
-      "name": "Batagay Station",
-      "country": "Rosja",
-      "temp": -58,
-      "date": "2026-12-20",
-      "lat": 67.66,
-      "lon": 134.64
-    },
-    {
       "name": "Verkhoyansk",
       "country": "Rosja",
       "temp": -57.8,
       "date": "2026-12-20",
       "lat": 67.551,
       "lon": 133.385
-    },
-    {
-      "name": "Verkhoyansk St.",
-      "country": "Rosja",
-      "temp": -57.8,
-      "date": "2026-12-20",
-      "lat": 67.54,
-      "lon": 133.39
     },
     {
       "name": "Oymyakon",
@@ -126,34 +110,18 @@
       "lon": 142.787
     },
     {
-      "name": "Oymyakon Station",
+      "name": "Chura",
       "country": "Rosja",
-      "temp": -57.7,
-      "date": "2026-12-20",
-      "lat": 63.45,
-      "lon": 142.79
-    },
-    {
-      "name": "Seymchan",
-      "country": "Rosja",
-      "temp": -52.5,
-      "date": "2026-12-19",
-      "lat": 62.933,
-      "lon": 152.383
-    },
-    {
-      "name": "Susuman",
-      "country": "Rosja",
-      "temp": -51.5,
-      "date": "2026-12-18",
-      "lat": 62.783,
-      "lon": 148.15
+      "temp": -52.4,
+      "date": "2026-12-21",
+      "lat": 60.983,
+      "lon": 130.633
     },
     {
       "name": "Yakutsk",
       "country": "Rosja",
-      "temp": -51.3,
-      "date": "2026-12-20",
+      "temp": -52.1,
+      "date": "2026-12-21",
       "lat": 62.031,
       "lon": 129.733
     },
@@ -164,6 +132,38 @@
       "date": "2026-12-20",
       "lat": 66.769,
       "lon": 123.364
+    },
+    {
+      "name": "Klinck Station",
+      "country": "Grenlandia",
+      "temp": -50.2,
+      "date": "2026-12-19",
+      "lat": 72.3,
+      "lon": -40.483
+    },
+    {
+      "name": "Vilyuysk",
+      "country": "Rosja",
+      "temp": -50.1,
+      "date": "2026-12-21",
+      "lat": 63.755,
+      "lon": 121.624
+    },
+    {
+      "name": "Eismitte",
+      "country": "Grenlandia",
+      "temp": -48.7,
+      "date": "2026-12-21",
+      "lat": 70.9,
+      "lon": -40.7
+    },
+    {
+      "name": "Summit Station",
+      "country": "Grenlandia",
+      "temp": -48.1,
+      "date": "2026-12-21",
+      "lat": 72.58,
+      "lon": -38.46
     }
   ]
 }
