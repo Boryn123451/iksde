@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T08:21:31.566Z",
-  "start_date": "2026-11-21",
-  "end_date": "2026-12-21",
+  "updated": "2026-12-24T08:22:43.816Z",
+  "start_date": "2026-11-22",
+  "end_date": "2026-12-22",
   "hot": [
     {
       "name": "Birdsville",
@@ -44,6 +44,14 @@
       "lon": 125.563
     },
     {
+      "name": "Rivadavia",
+      "country": "Argentyna",
+      "temp": 44.5,
+      "date": "2026-12-22",
+      "lat": -24.192,
+      "lon": -62.898
+    },
+    {
       "name": "Oodnadatta",
       "country": "Australia",
       "temp": 44.5,
@@ -74,14 +82,6 @@
       "date": "2026-12-06",
       "lat": -30.563,
       "lon": 136.879
-    },
-    {
-      "name": "Woomera",
-      "country": "Australia",
-      "temp": 43.7,
-      "date": "2026-12-06",
-      "lat": -31.199,
-      "lon": 136.832
     }
   ],
   "cold": [
@@ -94,12 +94,28 @@
       "lon": 134.633
     },
     {
+      "name": "Batagay Station",
+      "country": "Rosja",
+      "temp": -58,
+      "date": "2026-12-20",
+      "lat": 67.66,
+      "lon": 134.64
+    },
+    {
       "name": "Verkhoyansk",
       "country": "Rosja",
       "temp": -57.8,
       "date": "2026-12-20",
       "lat": 67.551,
       "lon": 133.385
+    },
+    {
+      "name": "Verkhoyansk St.",
+      "country": "Rosja",
+      "temp": -57.8,
+      "date": "2026-12-20",
+      "lat": 67.54,
+      "lon": 133.39
     },
     {
       "name": "Oymyakon",
@@ -110,60 +126,44 @@
       "lon": 142.787
     },
     {
-      "name": "Chura",
+      "name": "Oymyakon Station",
       "country": "Rosja",
-      "temp": -52.4,
-      "date": "2026-12-21",
-      "lat": 60.983,
-      "lon": 130.633
+      "temp": -57.7,
+      "date": "2026-12-20",
+      "lat": 63.45,
+      "lon": 142.79
     },
     {
       "name": "Yakutsk",
       "country": "Rosja",
-      "temp": -52.1,
-      "date": "2026-12-21",
+      "temp": -52.7,
+      "date": "2026-12-22",
       "lat": 62.031,
       "lon": 129.733
     },
     {
-      "name": "Zhigansk",
+      "name": "Chura",
       "country": "Rosja",
-      "temp": -50.5,
-      "date": "2026-12-20",
-      "lat": 66.769,
-      "lon": 123.364
+      "temp": -52.6,
+      "date": "2026-12-22",
+      "lat": 60.983,
+      "lon": 130.633
     },
     {
-      "name": "Klinck Station",
-      "country": "Grenlandia",
-      "temp": -50.2,
+      "name": "Seymchan",
+      "country": "Rosja",
+      "temp": -52.5,
       "date": "2026-12-19",
-      "lat": 72.3,
-      "lon": -40.483
+      "lat": 62.933,
+      "lon": 152.383
     },
     {
-      "name": "Vilyuysk",
+      "name": "Susuman",
       "country": "Rosja",
-      "temp": -50.1,
-      "date": "2026-12-21",
-      "lat": 63.755,
-      "lon": 121.624
-    },
-    {
-      "name": "Eismitte",
-      "country": "Grenlandia",
-      "temp": -48.7,
-      "date": "2026-12-21",
-      "lat": 70.9,
-      "lon": -40.7
-    },
-    {
-      "name": "Summit Station",
-      "country": "Grenlandia",
-      "temp": -48.1,
-      "date": "2026-12-21",
-      "lat": 72.58,
-      "lon": -38.46
+      "temp": -51.5,
+      "date": "2026-12-18",
+      "lat": 62.783,
+      "lon": 148.15
     }
   ]
 }
