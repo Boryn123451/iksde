@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T08:59:11.551Z",
-  "start_date": "2026-11-28",
-  "end_date": "2026-12-28",
+  "updated": "2026-12-31T08:58:08.929Z",
+  "start_date": "2026-11-29",
+  "end_date": "2026-12-29",
   "hot": [
     {
       "name": "Birdsville",
@@ -22,8 +22,8 @@
     {
       "name": "Moomba",
       "country": "Australia",
-      "temp": 45.1,
-      "date": "2026-12-13",
+      "temp": 45.2,
+      "date": "2026-12-29",
       "lat": -28.101,
       "lon": 140.198
     },
