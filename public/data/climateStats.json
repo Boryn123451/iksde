@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T08:58:08.929Z",
-  "start_date": "2026-11-29",
-  "end_date": "2026-12-29",
+  "updated": "2027-01-01T09:19:25.914Z",
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-30",
   "hot": [
     {
       "name": "Birdsville",
@@ -34,14 +34,6 @@
       "date": "2026-12-08",
       "lat": -21.171,
       "lon": 119.743
-    },
-    {
-      "name": "Fitzroy Crossing",
-      "country": "Australia",
-      "temp": 44.6,
-      "date": "2026-11-29",
-      "lat": -18.194,
-      "lon": 125.563
     },
     {
       "name": "Rivadavia",
@@ -82,6 +74,14 @@
       "date": "2026-12-06",
       "lat": -30.563,
       "lon": 136.879
+    },
+    {
+      "name": "Fitzroy Crossing",
+      "country": "Australia",
+      "temp": 44,
+      "date": "2026-12-07",
+      "lat": -18.194,
+      "lon": 125.563
     }
   ],
   "cold": [
